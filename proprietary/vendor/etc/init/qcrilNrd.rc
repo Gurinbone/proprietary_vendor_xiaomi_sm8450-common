@@ -66,10 +66,10 @@ on property:persist.radio.multisim.config=DSDS && property:ro.baseband=mdm
     start vendor.qcrild
     start vendor.qcrild2
 
-on property:persist.radio.restart_rild=1
+on property:persist.vendor.radio.restart_rild=1
     stop vendor.qcrild
     start vendor.qcrild
-on property:persist.radio.restart_rild=2
+on property:persist.vendor.radio.restart_rild=2
     stop vendor.qcrild
     stop vendor.qcrild2
     start vendor.qcrild
